@@ -18,7 +18,7 @@ Testovaná deska se k RPi4 připojuje přes 10pinový konektor J2 (barevný ploc
 
 | Pin J2 | Barva vodiče | Signál |
 |-------:|--------------|--------|
-| 1 | černá | CS |
+| 1 | černá | CSIN |
 | 2 | modrá | INT2 |
 | 3 | růžová | INT1 |
 | 4 | šedá | 3V3 |
@@ -26,7 +26,7 @@ Testovaná deska se k RPi4 připojuje přes 10pinový konektor J2 (barevný ploc
 | 6 | žlutá | SCL (SCK) |
 | 7 | fialová | GND |
 | 8 | hnědá | MOSI |
-| 9 | bílá | **doplnit** (v poznámkách nečitelné) |
+| 9 | bílá | CSAC |
 | 10 | červená | MISO |
 
 > **TODO:** ověřit piny 6, 7 a 9 podle schématu desky a tabulku opravit.
